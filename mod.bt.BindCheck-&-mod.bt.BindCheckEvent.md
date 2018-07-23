@@ -23,7 +23,7 @@ The BindCheckEvent class is used during bind checks to provide relevant informat
 ***
 # Example
 ```
-var left = mod.bt.Manager.getKeybind("key.left");
+var left = mod.bt.Binds.getKeybind("key.left");
 
 left.setBindCheck(function(e as mod.bt.BindCheckEvent){
      return e.getHeldStack().isEmpty;
